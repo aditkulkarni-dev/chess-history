@@ -1,0 +1,14 @@
+.venv/
+.local/
+data/
+*.egg-info/
+__pycache__/
+build/
+.ruff_cache/
+
+# Personal archives, including collections under a custom --data-dir
+*.sqlite3
+*.sqlite3-*
+*.pgn
+chess-history.log*
+writer.lock
