@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(dirname "$(readlink -f "$0")")
+if [ ! -x "$root/.venv/bin/chess-history" ]; then
+    echo "Run $root/setup.sh to install Chess History first." >&2
+    exit 1
+fi
+exec "$root/.venv/bin/chess-history" --data-dir "$root/data" "$@"
